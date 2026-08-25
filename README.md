@@ -11,4 +11,4 @@ This repository contains **release binaries only** (no source code).
 
 Source code is proprietary and not published here.
 
-Download: https://adora.whopayss.com/download
+Download: https://adorabrowser.site/download
